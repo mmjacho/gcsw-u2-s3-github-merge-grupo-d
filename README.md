@@ -41,7 +41,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 | 7 | Alonso Mikkail Serrano Abarca | `feature/alonso-serrano` | ⏳ Pendiente |
 | 8 | Elías Hernán Vera Landázuri | `feature/elias-vera` | ⏳ Pendiente |
 | 9 | Danna Briggitte Vera Moreira | `feature/danna-vera` | ⏳ Pendiente |
-| 10 | Luis Enrique Vera Sabando | `feature/luis-vera` | ⏳ Pendiente |
+| 10 | Luis Enrique Vera Sabando | `feature/luis-vera` | 🔧 Construyendo cambios |
 
 ---
 
@@ -51,6 +51,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 - **Rubén Alfredo Quiroga Peralta** — Preparación de su aporte individual en la rama `feature/ruben-quiroga` y actualización del registro de participación del Grupo D.
 
+- **Vera Sabando Luis Enrique** -- Añado mi cambio desde la rama `feature/vera-sabando`, realizo el merge con la rama main
 ---
 
 ## 🔄 Flujo de Trabajo (Procedimiento)
