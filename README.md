@@ -13,6 +13,10 @@
 
 > **Enlace al video (3–5 minutos):** *(Pendiente de publicar — pegar aquí el enlace de YouTube)*  
 > `https://youtu.be/PENDIENTE`
+> ## Vídeo de Alonso Serrano
+> youTube: https://youtu.be/kB67xekrRuI
+> Drive: https://drive.google.com/file/d/1THcn8HPXlESfQyrhsb3C1yHhw_by9tZl/view?usp=sharing
+> ## -------------------------------------------------------------------------------------
 
 El video documentará:
 - El repositorio en GitHub con las ramas creadas por los integrantes.
