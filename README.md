@@ -39,7 +39,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 | 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ⏳ Pendiente |
 | 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | ⏳ Pendiente |
 | 3 | Everaldo Alejandro Fernández Villamar | `feature/everaldo-fernandez` | ⏳ Pendiente |
-| 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ⏳ Pendiente |
+| 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ✅ Completado |
 | 5 | Rubén Alfredo Quiroga Peralta | `feature/ruben-quiroga` | 🔧 En preparación |
 | 6 | Ronny Andrés Sánchez Moriel | `feature/ronny-sanchez` | ⏳ Pendiente |
 | 7 | Alonso Mikkail Serrano Abarca | `feature/alonso-serrano` | ⏳ Pendiente |
@@ -56,13 +56,15 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 - **Rubén Alfredo Quiroga Peralta** — Preparación de su aporte individual en la rama `feature/ruben-quiroga` y actualización del registro de participación del Grupo D.
 
 - **Vera Sabando Luis Enrique** -- Añado mi cambio desde la rama `feature/vera-sabando`, realizo el merge con la rama main
+
+- **Mario Mauricio Jacho Cedeño** — Configuración inicial del repositorio grupal en GitHub, definición de la estructura base y flujo de trabajo, actualización del comando de clonación y aporte individual documentado en [`aportes/mario-jacho.md`](aportes/mario-jacho.md) desde la rama `feature/mario-jacho`.
 ---
 
 ## 🔄 Flujo de Trabajo (Procedimiento)
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [URL_DEL_REPOSITORIO]
+git clone https://github.com/mmjacho/gcsw-u2-s3-github-merge-grupo-d.git
 cd gcsw-u2-s3-github-merge-grupo-d
 ```
 
