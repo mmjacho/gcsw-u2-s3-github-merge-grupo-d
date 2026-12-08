@@ -36,7 +36,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 | # | Integrante | Rama sugerida | Estado |
 | :-: | :--- | :--- | :-: |
-| 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ⏳ Pendiente |
+| 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ⏳ Activado/Cumplido |
 | 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | ⏳ Pendiente |
 | 3 | Everaldo Alejandro Fernández Villamar | `feature/everaldo-fernandez` | ⏳ Pendiente |
 | 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ⏳ Pendiente |
@@ -56,8 +56,12 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 - **Rubén Alfredo Quiroga Peralta** — Preparación de su aporte individual en la rama `feature/ruben-quiroga` y actualización del registro de participación del Grupo D.
 
 - **Vera Sabando Luis Enrique** -- Añado mi cambio desde la rama `feature/vera-sabando`, realizo el merge con la rama main
+
+- **Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
+
+- **Anchundia Peñaherrera Jefferson Xamir** -- Añado mi cambio desde la rama `feature/jefferson-anchundia`, realizo el merge con la rama main
+
 ---
--**Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
 
 ## 🔄 Flujo de Trabajo (Procedimiento)
 
