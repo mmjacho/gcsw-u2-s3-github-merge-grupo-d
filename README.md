@@ -59,6 +59,8 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 ---
 -**Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
 
+- **Everaldo Fernández** --Agrego mi cambio desde 'feature/fernandez-everaldo' y se realiza el merge.
+
 ## 🔄 Flujo de Trabajo (Procedimiento)
 
 ### 1. Clonar el repositorio
