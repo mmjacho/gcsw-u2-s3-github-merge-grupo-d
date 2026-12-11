@@ -57,6 +57,8 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 - **Vera Sabando Luis Enrique** -- Añado mi cambio desde la rama `feature/vera-sabando`, realizo el merge con la rama main
 ---
+- **Vera Moreira Danna Briggitte** — Añadí mi aporte desde la rama feature/danna-vera e integré los cambios a main mediante Pull Request.
+
 -**Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
 
 ## 🔄 Flujo de Trabajo (Procedimiento)
