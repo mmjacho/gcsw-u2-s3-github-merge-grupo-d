@@ -44,7 +44,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 | 6 | Ronny Andrés Sánchez Moriel | `feature/ronny-sanchez` | ⏳ Pendiente |
 | 7 | Alonso Mikkail Serrano Abarca | `feature/alonso-serrano` | ⏳ Activado/Cumplido |
 | 8 | Elías Hernán Vera Landázuri | `feature/elias-vera` | ⏳ Pendiente |
-| 9 | Danna Briggitte Vera Moreira | `feature/danna-vera` | ⏳ Pendiente |
+| 9 | Danna Briggitte Vera Moreira | `feature/danna-vera` | Cumplido |
 | 10 | Luis Enrique Vera Sabando | `feature/luis-vera` | 🔧 Construyendo cambios |
 
 ---
