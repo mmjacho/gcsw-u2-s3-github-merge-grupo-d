@@ -37,7 +37,7 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 | # | Integrante | Rama sugerida | Estado |
 | :-: | :--- | :--- | :-: |
 | 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ⏳ Pendiente |
-| 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | ⏳ Pendiente |
+| 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | Cumplido |
 | 3 | Everaldo Alejandro Fernández Villamar | `feature/everaldo-fernandez` | ⏳ Pendiente |
 | 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ⏳ Pendiente |
 | 5 | Rubén Alfredo Quiroga Peralta | `feature/ruben-quiroga` | 🔧 En preparación |
