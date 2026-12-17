@@ -36,15 +36,15 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 | # | Integrante | Rama sugerida | Estado |
 | :-: | :--- | :--- | :-: |
-| 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ⏳ Activado/Cumplido |
-| 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | ⏳ Pendiente |
+| 1 | Jefferson Xamir Anchundia Peñaherrera | `feature/jefferson-anchundia` | ✅ Completado |
+| 2 | María Fernanda Chourio Linares | `feature/maria-chourio` | Cumplido |
 | 3 | Everaldo Alejandro Fernández Villamar | `feature/everaldo-fernandez` | ⏳ Pendiente |
-| 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ⏳ Pendiente |
+| 4 | Mario Mauricio Jacho Cedeño | `feature/mario-jacho` | ✅ Completado |
 | 5 | Rubén Alfredo Quiroga Peralta | `feature/ruben-quiroga` | 🔧 En preparación |
 | 6 | Ronny Andrés Sánchez Moriel | `feature/ronny-sanchez` | ⏳ Pendiente |
 | 7 | Alonso Mikkail Serrano Abarca | `feature/alonso-serrano` | ⏳ Activado/Cumplido |
 | 8 | Elías Hernán Vera Landázuri | `feature/elias-vera` | ⏳ Pendiente |
-| 9 | Danna Briggitte Vera Moreira | `feature/danna-vera` | ⏳ Pendiente |
+| 9 | Danna Briggitte Vera Moreira | `feature/danna-vera` | Cumplido |
 | 10 | Luis Enrique Vera Sabando | `feature/luis-vera` | 🔧 Construyendo cambios |
 
 ---
@@ -57,17 +57,22 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 - **Vera Sabando Luis Enrique** -- Añado mi cambio desde la rama `feature/vera-sabando`, realizo el merge con la rama main
 
-- **Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
+- **Mario Mauricio Jacho Cedeño** — Configuración inicial del repositorio grupal en GitHub, definición de la estructura base y flujo de trabajo, actualización del comando de clonación y aporte individual documentado en [`aportes/mario-jacho.md`](aportes/mario-jacho.md) desde la rama `feature/mario-jacho`.
+- **Vera Moreira Danna Briggitte** — Añadí mi aporte desde la rama feature/danna-vera e integré los cambios a main mediante Pull Request.
+
+-**Alonso Serrano Abarca** --Realizado mi cambio en la rama feature/mikk87; realizado el merge y el vídeo explicativo.....
 
 - **Anchundia Peñaherrera Jefferson Xamir** -- Añado mi cambio desde la rama `feature/jefferson-anchundia`, realizo el merge con la rama main
 
 ---
 
+- **Everaldo Fernández** --Agrego mi cambio desde 'feature/fernandez-everaldo' y se realiza el merge.
+
 ## 🔄 Flujo de Trabajo (Procedimiento)
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [URL_DEL_REPOSITORIO]
+git clone https://github.com/mmjacho/gcsw-u2-s3-github-merge-grupo-d.git
 cd gcsw-u2-s3-github-merge-grupo-d
 ```
 
