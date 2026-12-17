@@ -64,9 +64,9 @@ Aplicar los conceptos de control de versiones y gestión de cambios mediante el 
 
 - **Anchundia Peñaherrera Jefferson Xamir** -- Añado mi cambio desde la rama `feature/jefferson-anchundia`, realizo el merge con la rama main
 
----
-
 - **Everaldo Fernández** --Agrego mi cambio desde 'feature/fernandez-everaldo' y se realiza el merge.
+
+---
 
 ## 🔄 Flujo de Trabajo (Procedimiento)
 
@@ -108,13 +108,3 @@ Luego, en GitHub:
 git checkout main
 git pull origin main
 ```
-
----
-
-## 📊 Criterios de Evaluación
-
-| Criterio | Ponderación |
-| :--- | :-: |
-| Correcta aplicación de los conceptos de GitHub | 50 % |
-| Calidad de la explicación en el video | 30 % |
-| Trabajo colaborativo demostrado | 20 % |
